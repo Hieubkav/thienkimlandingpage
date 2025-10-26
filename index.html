@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thiên Kim Wine</title>
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
+  
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'eerie-black': '#1c1c1c',
+            'red-gold': '#ecaa4d',
+            'cherry-wine': '#9b2c3b',
+          },
+          fontFamily: {
+            serif: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <script type="importmap">
+  {
+    "imports": {
+      "react": "https://aistudiocdn.com/react@^19.2.0",
+      "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+      "react/": "https://aistudiocdn.com/react@^19.2.0/",
+      "framer-motion": "https://aistudiocdn.com/framer-motion@^12.23.24"
+    }
+  }
+  </script>
+
+  <style>
+    /* Custom scrollbar for a more elegant feel */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #1c1c1c;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(236, 170, 77, 0.5);
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #ecaa4d;
+    }
+    /* Set a base background color to prevent flash of unstyled content */
+    body {
+        background-color: #1c1c1c;
+        cursor: none; /* Hide default cursor for custom one to take over */
+    }
+    /* Ensure custom cursor is enforced on interactive elements */
+    a, button, input {
+        cursor: none;
+    }
+  </style>
+
+</head>
+<body class="bg-eerie-black antialiased">
+  <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
